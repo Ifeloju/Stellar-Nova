@@ -1,0 +1,10 @@
+﻿# App entry flow — confirms the initial authenticated dashboard is ready.
+appId: com.novapay.mobile
+---
+- runFlow: setup.yaml
+- assertVisible:
+    id: "dashboard-screen"
+- assertVisible:
+    id: "vault-balance-card"
+- assertVisible:
+    id: "dashboard-tab"

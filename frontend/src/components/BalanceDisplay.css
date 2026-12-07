@@ -1,0 +1,168 @@
+.balance-display {
+  padding: 1.5rem;
+  min-width: 300px;
+}
+
+.balance-display__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.balance-display__title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.balance-display__refresh {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.balance-display__refresh:hover:not(:disabled) {
+  background-color: var(--color-surface-hover);
+}
+
+.balance-display__refresh:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.balance-display__refresh-icon {
+  font-size: 1.5rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+/* spin keyframe is defined globally in Spinner.css */
+.balance-display__refresh-icon.spinning {
+  animation: spin 1s linear infinite;
+}
+
+.balance-display__empty {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--color-text-secondary);
+}
+
+.balance-display__error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background-color: var(--color-danger-bg);
+  border: 1px solid var(--color-danger);
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.balance-display__error-icon {
+  font-size: 1.25rem;
+}
+
+.balance-display__error-message {
+  color: var(--color-danger-text);
+  font-size: 0.875rem;
+  flex: 1;
+}
+
+.balance-display__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 1rem;
+  color: var(--color-text-secondary);
+}
+
+.balance-display__main {
+  margin-bottom: 1.5rem;
+}
+
+.balance-display__xlm {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.balance-display__amount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.balance-display__currency {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.balance-display__timestamp {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.balance-display__all-balances {
+  border-top: 1px solid var(--color-border);
+  padding-top: 1rem;
+}
+
+.balance-display__subtitle {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.balance-display__assets {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.balance-display__asset {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background-color: var(--color-bg-secondary);
+  border-radius: 0.375rem;
+}
+
+.balance-display__asset-code {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.balance-display__asset-balance {
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .balance-display {
+    padding: 1rem;
+  }
+
+  .balance-display__amount {
+    font-size: 1.75rem;
+  }
+
+  .balance-display__currency {
+    font-size: 1.125rem;
+  }
+}

@@ -1,0 +1,45 @@
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  color: var(--color-text-primary);
+}
+
+.empty-state__illustration {
+  margin-bottom: 16px;
+  max-width: 320px;
+}
+
+.empty-state__title {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.empty-state__description {
+  margin: 0 0 16px 0;
+  color: var(--color-text-secondary);
+}
+
+.empty-state__action {
+  background-color: var(--color-primary);
+  /* Fixed white text on a solid --color-primary fill — stays AA-compliant in both themes. */
+  /* stylelint-disable-next-line declaration-property-value-disallowed-list */
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empty-state__action:focus-visible {
+  outline: 2px solid var(--color-primary, #6C3FC5);
+  outline-offset: 2px;
+}
+
+.empty-state__action:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

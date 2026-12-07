@@ -1,0 +1,16 @@
+﻿{
+  "expo": {
+    "name": "Nova Pay",
+    "slug": "novapay-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "novapay",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.novapay.mobile"
+    },
+    "android": {
+      "package": "com.novapay.mobile"
+    }
+  }
+}

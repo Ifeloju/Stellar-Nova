@@ -1,0 +1,14 @@
+﻿# Smoke suite — verifies launch, balance fixture, and group navigation.
+appId: com.novapay.mobile
+---
+- runFlow: setup.yaml
+- assertVisible:
+    id: "dashboard-screen"
+- assertVisible:
+    id: "vault-balance-card"
+- tapOn:
+    id: "groups-tab"
+- assertVisible:
+    id: "group-card-1"
+- assertVisible:
+    text: "Lagos Ajo Circle"

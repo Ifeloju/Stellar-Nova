@@ -1,0 +1,10 @@
+﻿# Vault tab availability; vault creation is not implemented in the current app.
+appId: com.novapay.mobile
+---
+- runFlow: setup.yaml
+- tapOn:
+    id: "vault-tab"
+- assertVisible:
+    id: "vault-screen"
+- assertVisible:
+    text: "Placeholder vault tab"

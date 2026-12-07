@@ -1,0 +1,20 @@
+﻿/**
+ * TransactionHistoryPage — updated for Issue #769
+ *
+ * Now uses the new TransactionHistory component which wraps MUI DataGrid
+ * with Horizon API fetching, sorting, and pagination.
+ */
+import { TransactionHistory } from '../components/TransactionHistory';
+import { AppLayout } from '../ui';
+
+export default function TransactionHistoryPage() {
+  return (
+    <AppLayout
+      title="Transaction History"
+      subtitle="Your full contribution and payout history from the Stellar network"
+      footerText="Nova Pay - Built for transparent, on-chain goals"
+    >
+      <TransactionHistory pageSize={10} />
+    </AppLayout>
+  );
+}

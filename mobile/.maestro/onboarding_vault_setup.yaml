@@ -1,0 +1,10 @@
+﻿# Vault tab entry flow; vault setup screens are not part of the current app.
+appId: com.novapay.mobile
+---
+- runFlow: setup.yaml
+- tapOn:
+    id: "vault-tab"
+- assertVisible:
+    id: "vault-screen"
+- assertVisible:
+    text: "Placeholder vault tab"
